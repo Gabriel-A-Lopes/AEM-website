@@ -4,5 +4,5 @@
 "/content/AEM-website/configuration:/.helix/config.json",
 "/content/AEM-website/metadata:/metadata.json"
 ],
-"includes": ["/content/meu-site-aem-eds/"]
+"includes": ["/content/AEM-website/"]
 }
