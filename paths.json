@@ -1,8 +1,8 @@
 {
 "mappings": [
-"/content/meu-site-aem-eds:/",
-"/content/meu-site-aem-eds/configuration:/.helix/confi g.json",
-"/content/meu-site-aem-eds/metadata:/metadata.json"
+"/content/AEM-website:/",
+"/content/AEM-website/configuration:/.helix/config.json",
+"/content/AEM-website/metadata:/metadata.json"
 ],
 "includes": ["/content/meu-site-aem-eds/"]
 }
