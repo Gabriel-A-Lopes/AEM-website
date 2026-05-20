@@ -1,41 +1,48 @@
 {
-  "id": "hero",
-  "fields": [
+  "definitions": [
     {
-      "component": "text",
-      "name": "eyebrow",
-      "label": "Eyebrow (texto acima do título)",
-      "description": "Ex: Agência Digital · São Paulo"
-    },
-    {
-      "component": "richtext",
-      "name": "title",
-      "label": "Título principal",
-      "description": "Use H1. Para destacar uma palavra, envolva em <span class=\"highlight\">palavra</span>"
-    },
-    {
-      "component": "text",
-      "name": "subtitle",
-      "label": "Subtítulo",
-      "description": "Descrição curta da proposta de valor. Máx. 2 linhas."
-    },
-    {
-      "component": "text",
-      "name": "ctaLabel",
-      "label": "Texto do botão CTA",
-      "description": "Ex: Ver nosso trabalho"
-    },
-    {
-      "component": "aem-content",
-      "name": "ctaHref",
-      "label": "Destino do botão CTA",
-      "description": "Página de destino ao clicar no botão"
-    },
-    {
-      "component": "reference",
-      "name": "backgroundImage",
-      "label": "Imagem de fundo",
-      "description": "Resolução recomendada: 1920×1080px. Formatos: JPG, WebP."
+      "title": "Hero",
+      "id": "hero",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Hero",
+              "model": "hero"
+            }
+          }
+        }
+      }
     }
-  ]
+  ],
+  "models": [
+    {
+      "id": "hero",
+      "fields": [
+        {
+          "component": "reference",
+          "valueType": "string",
+          "name": "image",
+          "label": "Image",
+          "multi": false
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "imageAlt",
+          "label": "Alt",
+          "value": ""
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "value": "",
+          "label": "Text",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
 }
